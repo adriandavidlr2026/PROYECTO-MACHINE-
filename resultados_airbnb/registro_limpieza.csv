@@ -1,0 +1,8 @@
+regla,filas_antes,filas_despues,filas_eliminadas
+R1 duplicados exactos,48895,48895,0
+R2 last_review a fecha,48895,48895,0
+R3 faltantes (sin eliminar filas),48895,48895,0
+R4 precio no positivo,48895,48884,11
+R5 noches fuera de 1 a 365,48884,48870,14
+R6 precio mayor a 1000,48870,48631,239
+R7 atípicos reales (se mantienen),48631,48631,0

@@ -1,0 +1,12 @@
+indicador,Antes,Después,Cambio
+Filas,48895,48631,-264
+Columnas originales,16,16,0
+Nulos en columnas originales,20141,9911,-10230
+Nulos en predictores y objetivo,10052,0,-10052
+Duplicados exactos,0,0,0
+ID repetidos,0,0,0
+Precios no positivos,11,0,-11
+Precios superiores a 1000,239,0,-239
+Noches fuera de 1 a 365,14,0,-14
+Disponibilidad fuera de 0 a 365,0,0,0
+Fechas ausentes justificadas,10052,9911,-141

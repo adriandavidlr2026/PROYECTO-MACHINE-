@@ -1,0 +1,24 @@
+﻿variable,descripcion,tipo,unidad,rol,tratamiento
+id,Identificador del anuncio,entero,código,Control,Conservar; excluir de X
+name,Título del anuncio,texto,texto,Exploración,Sin dato y normalización de espacios
+host_id,Identificador del anfitrión,entero,código,Control,Conservar; excluir de X
+host_name,Nombre del anfitrión,texto,texto,Exploración,Sin dato y normalización de espacios
+neighbourhood_group,Distrito de Nueva York,categoría,5 distritos,Predictora,One-hot para modelo
+neighbourhood,Barrio del alojamiento,categoría,barrio,Exploración,Conservar; excluir de X inicialmente
+latitude,Latitud,decimal,grados,Predictora,Conservar escala original
+longitude,Longitud,decimal,grados,Predictora,Conservar escala original
+room_type,Tipo de alojamiento,categoría,3 tipos,Predictora,One-hot para modelo
+price,Precio publicado por noche,entero,USD,Objetivo,Conservar de 1 a 1000
+minimum_nights,Estancia mínima,entero,noches,Predictora,Conservar de 1 a 365
+number_of_reviews,Cantidad total de reseñas,entero,reseñas,Predictora,Conservar no negativos
+last_review,Fecha de última reseña,fecha,AAAA-MM-DD,Exploración,Convertir a fecha; vacío si no hay reseñas
+reviews_per_month,Promedio mensual de reseñas,decimal,reseñas/mes,Predictora,Imputar 0 si no tiene reseñas
+calculated_host_listings_count,Anuncios del anfitrión,entero,anuncios,Predictora,Conservar valores positivos
+availability_365,Días disponibles en el calendario anual,entero,días,Predictora,Conservar de 0 a 365
+log_price,Logaritmo natural de 1 + precio,decimal,log(1+USD),Objetivo alternativo,Derivada; excluir siempre de X
+neighbourhood_group_Brooklyn,Indicador de categoría: neighbourhood_group_Brooklyn,binario,0/1,Predictora derivada,One-hot descriptivo; 1 si pertenece
+neighbourhood_group_Manhattan,Indicador de categoría: neighbourhood_group_Manhattan,binario,0/1,Predictora derivada,One-hot descriptivo; 1 si pertenece
+neighbourhood_group_Queens,Indicador de categoría: neighbourhood_group_Queens,binario,0/1,Predictora derivada,One-hot descriptivo; 1 si pertenece
+neighbourhood_group_Staten Island,Indicador de categoría: neighbourhood_group_Staten Island,binario,0/1,Predictora derivada,One-hot descriptivo; 1 si pertenece
+room_type_Private room,Indicador de categoría: room_type_Private room,binario,0/1,Predictora derivada,One-hot descriptivo; 1 si pertenece
+room_type_Shared room,Indicador de categoría: room_type_Shared room,binario,0/1,Predictora derivada,One-hot descriptivo; 1 si pertenece

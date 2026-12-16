@@ -1,0 +1,5 @@
+regla,variable,celdas_afectadas,accion
+R2,last_review,38843,Conversión de texto a fecha
+R3,reviews_per_month,10052,Imputación estructural con 0
+R3,name,254,Completar faltantes y normalizar espacios
+R3,host_name,21,Completar faltantes y normalizar espacios

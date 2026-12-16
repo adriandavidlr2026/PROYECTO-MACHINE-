@@ -1,0 +1,10 @@
+criterio,cumple
+Predictores y objetivo completos,True
+IDs únicos,True
+Sin duplicados,True
+Precios dentro del alcance,True
+Estancias mínimas dentro del alcance,True
+Fechas ausentes solo sin reseñas,True
+Trazabilidad de exclusiones,True
+Original conservado,True
+Objetivo separado de predictores,True
