@@ -1,0 +1,5 @@
+muestra,metodo,Inicial,Después de apertura,Después de cierre,Descartados por borde,Después de borde,Descartados por tamaño,Final
+A,Otsu,126,100,100,6,94,46,48
+A,Adaptativo,218,129,128,8,120,72,48
+B,Otsu,142,99,99,4,95,47,48
+B,Adaptativo,419,136,136,6,130,82,48
